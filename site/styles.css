@@ -1601,3 +1601,8 @@ nav a[aria-current="page"]:after {content:""; height:2px; background:var(--fores
 #page-our-bites .swap { background: var(--sand); }
 /* The order page remains chooser -> order builder -> made to order. */
 #page-build-your-order .pick { background: var(--sand); }
+
+/* Hide the floating Place an order button */
+#sticky-order {
+  display: none !important;
+}
